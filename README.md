@@ -1,11 +1,11 @@
 # Gianfranco Perna — Portfolio
 
-Portfolio personale: lavori per clienti, progetti personali con codice sorgente esplorabile e competenze.
+Portfolio personale in italiano e inglese: lavori per clienti, un progetto di sicurezza, percorso e competenze.
 
-Sito statico (HTML, CSS e JavaScript senza build). Per vederlo in locale basta aprire `index.html`.
+Sito statico (un solo file HTML, nessuna build). Per vederlo in locale basta aprire `index.html`.
+La lingua si sceglie dal selettore IT/EN oppure con `?lang=it` / `?lang=en` nell'indirizzo.
 
 - `index.html` — la pagina
-- `img/` — screenshot dei progetti e foto
-- `src/` — codice sorgente dei progetti, caricato dal visualizzatore quando si clicca su un progetto
+- `img/` — foto, screenshot dei progetti e immagine per l'anteprima social (`og.jpg`)
 
 Contatti: pernagianfrancow@gmail.com
